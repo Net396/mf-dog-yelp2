@@ -1,4 +1,7 @@
-"""Entry: a dog's one-line Yelp review of living with its human."""
+"""Entry: a dog's one-line Yelp review of living with its human.
+
+Revision: rating, complaint, and the cheese it keeps coming back for.
+"""
 import os
 
 TEXT = (
